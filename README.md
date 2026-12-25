@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ TEAM 8 – CYBERSECURITY PROJECT
 
 <p align="center">
@@ -129,3 +130,7 @@ To strengthen our cybersecurity knowledge, improve technical skills, and contrib
 <p align="center">
   © 2026 Team 8 | Infotact Solutions
 </p>
+=======
+# infotact-project-1
+A project developed as part of the Infotact Solutions internship, showcasing practical implementation of technical concepts, hands-on development, problem-solving, and real-world software development skills.
+>>>>>>> ff3260275913f86affa10721393d56240c124ac8
