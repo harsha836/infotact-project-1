@@ -1,0 +1,110 @@
+[
+  {
+    "layer": "AST",
+    "algorithm": "RSA-2048",
+    "file": "../mock-enterprise-repo/AuthService.java",
+    "line": 10,
+    "evidence": "private static final String TOKEN_SIGNING_ALG = \"RSA-2048\";",
+    "quantum_vulnerable": true,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "DES",
+    "file": "../mock-enterprise-repo/AuthService.java",
+    "line": 13,
+    "evidence": "Cipher cipher = Cipher.getInstance(\"DES/ECB/PKCS5Padding\");",
+    "quantum_vulnerable": false,
+    "severity": "CRITICAL"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "RSA-2048",
+    "file": "../mock-enterprise-repo/AuthService.java",
+    "line": 20,
+    "evidence": "kpg.initialize(2048); // RSA-2048 baseline",
+    "quantum_vulnerable": true,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "BINARY",
+    "algorithm": "AES-SBOX",
+    "file": "../mock-enterprise-repo/legacy_crypto.bin",
+    "line": 0,
+    "evidence": "AES S-box signature (63 7c 77 7b f2 6b 6f c5) at offset 0x60",
+    "quantum_vulnerable": false,
+    "severity": "MEDIUM"
+  },
+  {
+    "layer": "BINARY",
+    "algorithm": "RSA-OID",
+    "file": "../mock-enterprise-repo/legacy_crypto.bin",
+    "line": 0,
+    "evidence": "DER-encoded RSA OID (1.2.840.113549.1.1.1) at offset 0x88",
+    "quantum_vulnerable": true,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "SECRET_KEY",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 6,
+    "evidence": "SECRET_KEY = \"sk_live_legacy_hardcoded_secret_key_9981\"",
+    "quantum_vulnerable": false,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "MD5",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 10,
+    "evidence": "\"\"\"Hash a transaction ID using weak MD5.\"\"\"",
+    "quantum_vulnerable": false,
+    "severity": "CRITICAL"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "MD5",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 11,
+    "evidence": "return hashlib.md5(tx_id.encode(\"utf-8\")).hexdigest()",
+    "quantum_vulnerable": false,
+    "severity": "CRITICAL"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "SHA-1",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 14,
+    "evidence": "def sign_receipt_sha1(payload: bytes) -> str:",
+    "quantum_vulnerable": false,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "SHA-1",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 15,
+    "evidence": "\"\"\"Generate a legacy SHA-1 digest for receipt verification.\"\"\"",
+    "quantum_vulnerable": false,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "SHA-1",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 16,
+    "evidence": "return hashlib.sha1(payload).hexdigest()",
+    "quantum_vulnerable": false,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "AST",
+    "algorithm": "RSA-1024",
+    "file": "../mock-enterprise-repo/payment_service.py",
+    "line": 21,
+    "evidence": "private_key = RSA.generate(1024)",
+    "quantum_vulnerable": true,
+    "severity": "CRITICAL"
+  }
+]

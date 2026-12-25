@@ -1,0 +1,33 @@
+[
+  {
+    "layer": "NETWORK_TLS",
+    "src_ip": "10.24.8.14",
+    "dst_ip": "172.16.40.105",
+    "dst_port": 443,
+    "protocol": "TLSv1.2",
+    "cipher_suite": "TLS_RSA_WITH_AES_128_CBC_SHA",
+    "quantum_vulnerable": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "layer": "NETWORK_TLS",
+    "src_ip": "10.24.8.22",
+    "dst_ip": "172.16.40.210",
+    "dst_port": 443,
+    "protocol": "TLSv1.2",
+    "cipher_suite": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "quantum_vulnerable": true,
+    "severity": "HIGH"
+  },
+  {
+    "layer": "NETWORK_TLS",
+    "src_ip": "10.24.9.5",
+    "dst_ip": "172.16.40.88",
+    "dst_port": 443,
+    "protocol": "TLSv1.0",
+    "cipher_suite": "TLS_RSA_WITH_AES_256_CBC_SHA",
+    "quantum_vulnerable": true,
+    "severity": "CRITICAL"
+  }
+]
+
